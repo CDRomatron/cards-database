@@ -57,7 +57,9 @@ export interface variant_detailed {
 		| 'missing-hp' | 'aoki-error' | '1999-copyright' | 'evolution-box-error' | 'no-holo-error' | 'd-ink-dot-error'
 		| 'energy-symbol-error' | 'text-error' | 'shifted-energy-cost' | 'japanese-back' | 'no-e-reader' | 'rarity-error'
 		| 'cosmos' | 'blue-border' | 'glossy' | 'shadowless-red-cheek' | '2019-copyright' | '2020-copyright' | 'nintedo-error'
-		| '1995-1998-copyright' | 'no-rarity' | 'missing-retreat-cost' | 'phanphy-error' | 'peelable-ditto'
+		| '1995-1998-copyright' | 'no-rarity' | 'missing-retreat-cost' | 'phanphy-error' | 'peelable-ditto' | 'meadow-pattern-pink'
+		| 'high-plains-pattern-orange' | 'savanna-pattern-green' | 'icy-snow-pattern-white' | 'marine-pattern-blue'
+		| 'continental-pattern-yellow'
 
 	/**
 	 * define the size of the card
